@@ -40,7 +40,9 @@ h2{font-size:clamp(1.6rem,3.5vw,2.3rem);margin-bottom:.4em}
 .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.6em}
 .lead{color:var(--muted);font-size:1.08rem;max-width:40em}
 .center{text-align:center}.center .lead{margin:0 auto}
-section{padding:72px 0}
+section{padding:56px 0}
+.qr-sec{padding:48px 0}
+@media (min-width:761px){.qr-sec + section{padding-top:8px}}
 
 /* ===== HERO ===== */
 .hero{background:radial-gradient(120% 80% at 85% 10%,#2b4a78 0%,var(--navy) 55%);color:#fff;padding:28px 0 0;overflow:hidden;position:relative;isolation:isolate}
@@ -227,7 +229,7 @@ main h3{text-transform:uppercase;letter-spacing:.02em}
 @media (max-width:760px){
   .grid-3.g2{grid-template-columns:1fr}
   .faq{grid-template-columns:1fr}.faq h2,.faq details{grid-column:1;grid-row:auto}
-  section{padding:56px 0}
+  section{padding:44px 0}
   .hero-grid{grid-template-columns:1fr;gap:8px;padding-top:28px}
   .hero-copy{padding-bottom:20px}
   .hero-phone{width:min(250px,76%)}
