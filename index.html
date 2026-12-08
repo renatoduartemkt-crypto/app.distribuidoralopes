@@ -158,7 +158,7 @@ main h3{text-transform:uppercase;letter-spacing:.02em}
 
 /* ===== MARCAS ===== */
 .brands{padding:56px 0;overflow:hidden}
-.marquee{margin-top:26px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee{width:min(calc(var(--wrap) - 40px),calc(100% - 40px));margin:26px auto 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
 .track{display:flex;gap:16px;width:max-content;animation:scroll 40s linear infinite}
 .marquee:hover .track{animation-play-state:paused}
 .logo-card{background:#fff;border:1px solid var(--line);border-radius:12px;width:170px;height:84px;display:grid;place-items:center;padding:12px;flex:none}
