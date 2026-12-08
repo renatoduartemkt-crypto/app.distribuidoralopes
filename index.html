@@ -45,7 +45,8 @@ section{padding:72px 0}
 /* ===== HERO ===== */
 .hero{background:radial-gradient(120% 80% at 85% 10%,#2b4a78 0%,var(--navy) 55%);color:#fff;padding:28px 0 0;overflow:hidden}
 .hero .top{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.hero .logo{height:44px;width:auto}
+.hero .logo{display:block;height:56px;width:auto;margin-bottom:32px}
+@media (max-width:760px){.hero .logo{height:44px;margin-bottom:22px}}
 .help-link{font-size:.9rem;color:#cfd8e6;text-decoration:none;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
 .help-link:hover{background:rgba(255,255,255,.08)}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:end;gap:40px;padding-top:36px}
@@ -258,11 +259,9 @@ main h3{text-transform:uppercase;letter-spacing:.02em}
 <!-- ========== 1. HERO: Promessas 1 e 2 ========== -->
 <header class="hero">
   <div class="wrap">
-    <div class="top">
-      <img class="logo" src="assets/lopes-logo.webp" width="343" height="96" alt="Distribuidora Lopes">
-    </div>
     <div class="hero-grid">
       <div class="hero-copy">
+        <img class="logo" src="assets/lopes-logo.webp" width="343" height="96" alt="Distribuidora Lopes">
         <span class="eyebrow">App Lopes</span>
         <h1>Faça seus pedidos à Lopes <em>pelo celular</em>.</h1>
         <p class="sub">Catálogo, preços e pedidos a qualquer hora. Grátis para iPhone e Android.</p>
