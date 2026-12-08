@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>App Lopes | Faça seus pedidos pelo celular</title>
+<meta name="claude:search" content="Landing page de download do App Lopes, aplicativo de pedidos B2B da Distribuidora Lopes para iPhone e Android. Mostra a promessa, os números da empresa, os benefícios, o passo a passo de acesso, as marcas parceiras, garantias e dúvidas frequentes, com botões para App Store e Google Play. Página única em azul-marinho e laranja com mockup do celular.">
+
+<meta name="description" content="Baixe o App Lopes para iPhone ou Android: catálogo, preços e pedidos da Distribuidora Lopes pelo celular, a qualquer hora.">
+<meta name="theme-color" content="#1A2D4A">
+<!-- Endereço oficial da página -->
+<link rel="canonical" href="https://app.distribuidoralopes.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Baixe o App Lopes">
+<meta property="og:description" content="Catálogo, preços e pedidos da Lopes pelo celular, a qualquer hora.">
+<meta property="og:image" content="https://app.distribuidoralopes.com.br/assets/celular-app-720.webp">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/azosans-black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/azosans-regular.woff2" as="font" type="font/woff2" crossorigin>
+
+<style>
+@font-face{font-family:"AzoSans";src:url(assets/azosans-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"AzoSans";src:url(assets/azosans-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"AzoSans";src:url(assets/azosans-black.woff2) format("woff2");font-weight:900;font-display:swap}
+
+:root{
+  --navy:#1A2D4A; --navy-dk:#13223a; --orange:#F04E2D; --blue:#0E5C9A;
+  --bg:#F4F6F9; --card:#fff; --text:#1A2D4A; --muted:#5b6b82; --line:#e2e7ee;
+  --radius:16px; --wrap:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"AzoSans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--text);background:var(--bg);line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.1;font-weight:900}
+h2{font-size:clamp(1.6rem,3.5vw,2.3rem);margin-bottom:.4em}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:.6em}
+.lead{color:var(--muted);font-size:1.08rem;max-width:40em}
+.center{text-align:center}.center .lead{margin:0 auto}
+section{padding:72px 0}
+
+/* ===== HERO ===== */
+.hero{background:radial-gradient(120% 80% at 85% 10%,#2b4a78 0%,var(--navy) 55%);color:#fff;padding:28px 0 0;overflow:hidden}
+.hero .top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.hero .logo{height:44px;width:auto}
+.help-link{font-size:.9rem;color:#cfd8e6;text-decoration:none;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+.help-link:hover{background:rgba(255,255,255,.08)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:end;gap:40px;padding-top:36px}
+.hero-copy{padding-bottom:64px}
+.hero h1{font-size:clamp(2rem,4.6vw,3.3rem);margin-bottom:.4em}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero p.sub{color:#d6deea;font-size:1.1rem;max-width:32em;margin-bottom:26px}
+.stores{display:flex;flex-wrap:wrap;gap:12px}
+.store{display:inline-flex;align-items:center;gap:12px;min-width:210px;padding:12px 20px;border-radius:12px;text-decoration:none;background:#fff;color:var(--navy);font-weight:700;transition:transform .15s,box-shadow .15s}
+.store:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.store svg{width:28px;height:28px;flex:none}
+.store small{display:block;font-weight:400;font-size:.75rem;color:var(--muted);line-height:1.1}
+.store span{line-height:1.15;font-size:1.05rem}
+.hero .note{margin-top:16px;font-size:.88rem;color:#aebbd0;display:flex;flex-wrap:wrap;gap:6px 16px}
+.hero .note span::before{content:"✓ ";color:var(--orange);font-weight:700}
+.hero-phone{justify-self:center;width:min(340px,100%);filter:drop-shadow(0 30px 40px rgba(0,0,0,.35));margin-bottom:-10px}
+.hero-media{justify-self:center;display:grid;place-items:end center;width:100%}
+.hero-media>*{grid-area:1/1}
+.hero-video{display:none;width:min(456px,100%);height:auto;margin-bottom:-10px;opacity:0;transition:opacity .4s;pointer-events:none}
+.hero-media.video-on .hero-video{display:block}
+.hero-media.has-video .hero-video{opacity:1}
+.hero-media.has-video .hero-phone{display:none}
+html.is-ios .store.ios,html.is-android .store.android{background:var(--orange);color:#fff}
+html.is-ios .store.ios small,html.is-android .store.android small{color:#ffe2da}
+html.is-ios .store.android,html.is-android .store.ios{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+html.is-ios .store.android small,html.is-android .store.ios small{color:#aebbd0}
+
+/* ===== AUTORIDADE ===== */
+.authority{background:#fff;border-bottom:1px solid var(--line);padding:0}
+.auth-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.auth{padding:26px 18px;text-align:center;border-right:1px solid var(--line)}
+.auth:last-child{border-right:0}
+.auth strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;color:var(--orange);line-height:1.05}
+.auth span{display:block;font-size:.9rem;color:var(--muted);margin-top:4px}
+
+/* ===== TÍTULOS (caixa alta no corpo) ===== */
+main h2{text-transform:uppercase;letter-spacing:.01em}
+main h3{text-transform:uppercase;letter-spacing:.02em}
+
+/* ===== APP PARA A SUA LOJA (público + benefícios) ===== */
+.for-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-top:6px}
+.for-label{font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px 6px 6px;font-weight:700;font-size:.92rem}
+.chip i{width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-style:normal}
+.chip i svg{width:15px;height:15px}
+
+/* ===== BENEFÍCIOS ===== */
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card .ic{width:44px;height:44px;border-radius:12px;background:#fde9e4;color:var(--orange);display:grid;place-items:center;margin-bottom:14px}
+.card .ic svg{width:24px;height:24px}
+.card h3{font-size:1rem;font-weight:700;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.95rem}
+
+/* ===== ANTES x DEPOIS ===== */
+.ba{display:grid;grid-template-columns:1fr auto 1.25fr;gap:18px;align-items:stretch;margin-top:28px}
+.ba-card{border-radius:var(--radius);padding:26px 28px;display:flex;gap:22px;align-items:center}
+.ba-before{background:#fff;border:1px dashed #c3cddb}
+.ba-after{background:var(--navy);color:#fff;padding-right:0;overflow:hidden;align-items:flex-end;padding-bottom:0}
+.ba-after .ba-txt{padding-bottom:26px;align-self:center}
+.ba-tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:4px 12px;margin-bottom:12px;background:#e8edf3;color:var(--muted)}
+.ba-after .ba-tag{background:var(--orange);color:#fff}
+.ba ul{list-style:none;display:grid;gap:9px}
+.ba li{display:flex;gap:10px;align-items:flex-start;font-size:.98rem;line-height:1.35}
+.ba li::before{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:.78rem;font-weight:900;margin-top:-1px}
+.ba-before li{color:var(--muted)}
+.ba-before li::before{content:"✕";background:#eef1f5;color:#8a97aa}
+.ba-after li{font-weight:700}
+.ba-after li::before{content:"✓";background:var(--orange);color:#fff}
+.ba-after li em{font-style:normal;color:var(--orange)}
+.ba-ill{flex:none;width:96px;height:96px;border-radius:50%;background:#eef1f5;color:#8a97aa;display:grid;place-items:center}
+.ba-ill svg{width:48px;height:48px}
+.ba-phone{flex:none;width:150px;margin-left:auto;align-self:flex-end;border:6px solid #0b1424;border-bottom:0;border-radius:24px 24px 0 0;overflow:hidden;box-shadow:0 -10px 30px rgba(0,0,0,.3);transform:translateY(8px)}
+.ba-phone img{width:100%;height:190px;object-fit:cover;object-position:top}
+.ba-arrow{align-self:center;width:46px;height:46px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;box-shadow:0 6px 16px rgba(240,78,45,.35)}
+.ba-arrow svg{width:22px;height:22px}
+
+/* ===== PASSO A PASSO ===== */
+.steps-sec{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:36px;counter-reset:s}
+.steps>li{padding:26px 22px 24px;border-radius:var(--radius);background:var(--bg);counter-increment:s}
+.steps>li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-weight:900;font-size:1.1rem;margin-bottom:14px}
+.steps>li:nth-child(3)::before{background:var(--orange)}
+.steps h3{font-size:1.08rem;font-weight:700;margin-bottom:6px}
+.steps p{color:var(--muted);font-size:.95rem}
+.steps.steps-3{grid-template-columns:repeat(3,1fr)}
+.steps.steps-3>li{display:flex;flex-direction:column}
+.step-foot{margin-top:auto;padding-top:18px;display:grid;gap:8px}
+.mini-store{display:flex;align-items:center;gap:10px;background:#fff;border-radius:10px;padding:9px 12px;text-decoration:none;font-weight:700;font-size:.9rem}
+.mini-store svg{width:20px;height:20px;flex:none}
+.mini-check{display:flex;align-items:center;gap:10px;background:#fff;border-radius:10px;padding:9px 12px;font-weight:700;font-size:.9rem}
+.mini-check::before{content:"✓";flex:none;width:20px;height:20px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:.72rem;font-weight:900}
+.path{background:#fff;border-radius:12px;padding:12px 14px;margin-top:10px}
+.path p{font-size:.93rem}
+.path-tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:var(--navy);border-radius:999px;padding:3px 10px;margin-bottom:6px}
+.path-tag.alt{background:var(--orange)}
+.help-bar{margin-top:18px;display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;background:var(--bg);border-radius:var(--radius);padding:18px 22px}
+.help-bar .hb-txt{display:flex;align-items:center;gap:14px}
+.help-bar .hb-ic{flex:none;width:44px;height:44px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center}
+.help-bar .hb-ic svg{width:24px;height:24px}
+.help-bar strong{display:block;font-size:1.02rem}
+.help-bar span{color:var(--muted);font-size:.93rem}
+.btn-wa{display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#fff;font-weight:700;text-decoration:none;border-radius:12px;padding:12px 20px;transition:transform .15s,box-shadow .15s}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(37,211,102,.35)}
+.btn-wa svg{width:20px;height:20px}
+
+/* ===== MARCAS ===== */
+.brands{padding:56px 0;overflow:hidden}
+.marquee{margin-top:26px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;gap:16px;width:max-content;animation:scroll 40s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.logo-card{background:#fff;border:1px solid var(--line);border-radius:12px;width:170px;height:84px;display:grid;place-items:center;padding:12px;flex:none}
+.logo-card img{max-height:52px;width:auto;object-fit:contain}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.brands .lead strong{color:var(--orange)}
+
+/* ===== CASES ===== */
+.cases .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.quote p{font-size:1.05rem;margin-bottom:16px}
+.quote p::before{content:"“";color:var(--orange);font-size:2.4rem;font-weight:900;line-height:0;vertical-align:-.4em;margin-right:4px}
+.quote footer{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:.9rem}
+.quote footer i{width:44px;height:44px;border-radius:50%;background:var(--line);display:block}
+.quote footer b{color:var(--text);display:block}
+
+/* ===== GARANTIAS ===== */
+.guar{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.grid-3.g2{grid-template-columns:repeat(2,1fr)}
+.seal{display:flex;gap:16px;align-items:flex-start;padding:22px;border-radius:var(--radius);background:var(--bg)}
+.seal .ic{flex:none;width:48px;height:48px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center}
+.seal .ic svg{width:24px;height:24px}
+.seal h3{font-size:1.05rem;font-weight:700;margin-bottom:4px}
+.seal p{color:var(--muted);font-size:.93rem}
+
+/* ===== QR ===== */
+.qr-grid{display:grid;grid-template-columns:1fr auto auto;gap:28px;align-items:center}
+.qr{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:center;width:220px}
+.qr img{width:180px;height:180px;margin:0 auto 10px;image-rendering:pixelated}
+.qr strong{display:block;text-transform:uppercase;letter-spacing:.06em}.qr small{color:var(--muted)}
+
+/* ===== FAQ ===== */
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:48px;align-items:start}
+.faq h2{grid-column:1;grid-row:1 / span 20}
+.faq details{grid-column:2}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:14px}
+.faq summary{cursor:pointer;list-style:none;padding:18px 52px 18px 20px;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--orange);font-weight:400}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 20px 18px;color:var(--muted)}
+
+/* ===== CTA FINAL ===== */
+.final{background:var(--navy);color:#fff;text-align:center}
+.final h2{color:#fff}
+.final p{color:#cfd8e6;margin:0 auto 26px;max-width:34em}
+.final .stores{justify-content:center}
+.wa-inline{display:inline-flex;align-items:center;gap:8px;margin-top:26px;color:#fff;font-weight:700;text-decoration:none;border-bottom:2px solid #25D366;padding-bottom:2px}
+.wa-inline svg{width:20px;height:20px;color:#25D366}
+.site-footer{background:var(--navy-dk);color:#93a3bb;font-size:.85rem;padding:26px 0}
+.site-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.wa-float{position:fixed;right:18px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.25);z-index:20}
+.wa-float svg{width:30px;height:30px}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width:960px){
+  .steps.steps-3{grid-template-columns:1fr}
+  .grid-4,.steps{grid-template-columns:repeat(2,1fr)}
+  .ba{grid-template-columns:1fr}
+  .ba-arrow{justify-self:center;transform:rotate(90deg)}
+  .grid-3{grid-template-columns:1fr}
+  .auth-grid{grid-template-columns:repeat(2,1fr)}
+  .auth:nth-child(2){border-right:0}
+  .auth:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media (max-width:760px){
+  .grid-3.g2{grid-template-columns:1fr}
+  .faq{grid-template-columns:1fr}.faq h2,.faq details{grid-column:1;grid-row:auto}
+  section{padding:56px 0}
+  .hero-grid{grid-template-columns:1fr;gap:8px;padding-top:28px}
+  .hero-copy{padding-bottom:20px}
+  .hero-phone{width:min(250px,76%)}
+  .hero-video{width:min(336px,100%)}
+  .store{flex:1 1 100%}
+  .help-link{display:none}
+  .qr-sec{display:none}
+  .cases .grid-2{grid-template-columns:1fr}
+  .ba-ill{width:64px;height:64px}.ba-ill svg{width:32px;height:32px}
+  .ba-card{padding:22px}
+  .ba-phone{width:118px}
+  .help-bar{padding:18px}
+  .btn-wa{flex:1 1 100%;justify-content:center}
+}
+@media (max-width:520px){.grid-4,.steps{grid-template-columns:1fr}
+  .ba-after{flex-direction:column;align-items:stretch;padding-right:22px}
+  .ba-after .ba-txt{padding-bottom:0}
+  .ba-phone{margin:0 auto;width:160px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.track{animation:none;flex-wrap:wrap;width:auto;justify-content:center}.track [aria-hidden]{display:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.37 12.6c-.02-2.24 1.83-3.32 1.91-3.37-1.04-1.52-2.66-1.73-3.24-1.75-1.38-.14-2.69.81-3.39.81-.7 0-1.78-.79-2.92-.77-1.5.02-2.89.87-3.66 2.22-1.56 2.71-.4 6.72 1.12 8.92.74 1.08 1.63 2.29 2.79 2.24 1.12-.04 1.54-.72 2.89-.72 1.35 0 1.73.72 2.91.7 1.2-.02 1.96-1.1 2.7-2.18.85-1.25 1.2-2.46 1.22-2.52-.03-.01-2.33-.9-2.35-3.56zM14.15 6.02c.62-.75 1.03-1.78.92-2.82-.89.04-1.96.59-2.6 1.34-.57.66-1.07 1.72-.94 2.73.99.08 2-.5 2.62-1.25z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="#00D7FE" d="M3.6 2.3c-.3.3-.4.7-.4 1.3v16.8c0 .6.2 1 .4 1.3l.1.1 9.4-9.4v-.2L3.7 2.2z"/><path fill="#FFCE00" d="m16.2 15.5-3.1-3.1v-.2l3.1-3.1.1.1 3.7 2.1c1.1.6 1.1 1.6 0 2.2l-3.7 2.1z"/><path fill="#FF3A44" d="m16.3 15.4-3.2-3.2-9.5 9.5c.4.4.9.4 1.6.1l11.1-6.4"/><path fill="#00F076" d="M16.3 9 5.2 2.7c-.6-.4-1.2-.3-1.6.1l9.5 9.4z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.43 9.43 0 0 1-4.81-1.32l-.35-.2-3.57.93.95-3.48-.22-.36a9.42 9.42 0 0 1-1.44-5.03c0-5.2 4.24-9.44 9.46-9.44 2.52 0 4.9.99 6.68 2.77a9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.45-9.45 9.45zm8.04-17.49A11.3 11.3 0 0 0 12.04.67C5.77.67.67 5.77.67 12.04c0 2 .52 3.96 1.52 5.69L.57 23.33l5.73-1.5a11.33 11.33 0 0 0 5.73 1.46h.01c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.89-3.33-8.04z"/></symbol>
+</svg>
+
+<!-- ========== 1. HERO: Promessas 1 e 2 ========== -->
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <img class="logo" src="assets/lopes-logo.webp" width="343" height="96" alt="Distribuidora Lopes">
+    </div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">App Lopes</span>
+        <h1>Faça seus pedidos à Lopes <em>pelo celular</em>.</h1>
+        <p class="sub">Catálogo, preços e pedidos a qualquer hora. Grátis para iPhone e Android.</p>
+        <div class="stores">
+          <a class="store ios js-store" data-loja="app_store" href="https://apps.apple.com/br/app/distribuidora-lopes/id1636501120" target="_blank" rel="noopener">
+            <svg><use href="#i-apple"/></svg><span><small>Baixar na</small>App Store</span></a>
+          <a class="store android js-store" data-loja="google_play" href="https://play.google.com/store/apps/details?id=br.com.distribuidoralopes.b2b_app" target="_blank" rel="noopener">
+            <svg><use href="#i-play"/></svg><span><small>Disponível no</small>Google Play</span></a>
+        </div>
+        <p class="note"><span>Já compra pelo site? Entre com o mesmo login e senha</span></p>
+      </div>
+      <div class="hero-media" id="heroMedia">
+        <img class="hero-phone" src="assets/celular-app-360.webp"
+             srcset="assets/celular-app-360.webp 360w, assets/celular-app-720.webp 720w"
+             sizes="(max-width:760px) 250px, 340px" width="360" height="724" fetchpriority="high"
+             alt="Tela inicial do App Lopes com busca, categorias e lançamentos">
+        <!-- Vídeo com fundo transparente (WebM VP9). Safari/iPhone e "reduzir movimento" ficam com a imagem acima. -->
+        <video class="hero-video" id="heroVideo" muted loop playsinline preload="none" width="960" height="1440"
+               data-src="assets/video/app-lopes-mockup.webm" aria-hidden="true"></video>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ========== 2. AUTORIDADE ========== -->
+<!-- [CONFIRMAR] Números da apresentação institucional: checar se estão atualizados -->
+<section class="authority" aria-label="Sobre a Distribuidora Lopes">
+  <div class="wrap auth-grid">
+    <div class="auth"><strong>30+ anos</strong><span>abastecendo lojas da região</span></div>
+    <div class="auth"><strong>10 mil+</strong><span>clientes em 295 municípios</span></div>
+    <div class="auth"><strong>Top 50</strong><span>Atacado · Ranking Anamaco 2026</span></div>
+    <div class="auth"><strong>Nº 1</strong><span>em material de construção em MS, MT, RO e AC</span></div>
+  </div>
+</section>
+
+<!-- ========== 3. APP PARA A SUA LOJA (público + benefícios + antes/depois) ========== -->
+<section class="benefits">
+  <div class="wrap">
+    <h2>Um app feito para a sua loja</h2>
+    <div class="for-row">
+      <span class="for-label">Para lojas de</span>
+      <div class="chips">
+      <span class="chip"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></i>Material de construção</span>
+      <span class="chip"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></i>Ferragens</span>
+      <span class="chip"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></i>Elétrica</span>
+      <span class="chip"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h8a4 4 0 0 1 4 4v9M4 4v6M16 20h4"/></svg></i>Hidráulica</span>
+      <span class="chip"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4-3 7-7 7-12A7 7 0 0 0 5 10c0 5 3 9 7 12z"/><path d="M12 22V10"/></svg></i>Agropecuária e pet shop</span>
+      </div>
+    </div>
+    <div class="grid-4">
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <h3>Pedido a qualquer hora</h3>
+        <p>Inclusive à noite e no fim de semana.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+        <h3>Busca por código ou nome</h3>
+        <p>Catálogo por categoria, com o seu preço na tela.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v4H3zM5 7v13h14V7M10 11h4"/></svg></div>
+        <h3>Compra só o que gira</h3>
+        <p>Reposição rápida, menos capital parado em estoque.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></div>
+        <h3>Lançamentos</h3>
+        <!-- [CONFIRMAR] dado de investimentos 2026 --><p>Mais de 3.500 novos itens em 2026, visíveis no app assim que entram.</p>
+      </div>
+    </div>
+    <div class="ba">
+      <div class="ba-card ba-before">
+        <div class="ba-ill" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
+        <div class="ba-txt"><span class="ba-tag">Antes</span>
+          <ul><li>Ligar ou esperar o vendedor</li><li>Pedido só em horário comercial</li><li>Preço e catálogo por telefone</li></ul></div>
+      </div>
+      <div class="ba-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+      <div class="ba-card ba-after">
+        <div class="ba-txt"><span class="ba-tag">Com o app</span>
+          <ul><li><span>Pedido feito <em>na hora</em>, pelo celular</span></li><li>A qualquer hora, até no fim de semana</li><li>Catálogo e o seu preço na tela</li></ul></div>
+        <div class="ba-phone"><img src="assets/app-carrinho.webp" width="420" height="896" alt="Carrinho do App Lopes com produtos e total do pedido" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 5. PASSO A PASSO ========== -->
+<section class="steps-sec" id="como-comecar">
+  <div class="wrap">
+    <h2>Comece a pedir em 3 passos</h2>
+    <ol class="steps steps-3">
+      <li><h3>Baixe o app</h3><p>Procure <strong>Distribuidora Lopes</strong> na App Store ou no Google Play.</p>
+        <div class="step-foot">
+          <a class="mini-store js-store" data-loja="app_store_passos" href="https://apps.apple.com/br/app/distribuidora-lopes/id1636501120" target="_blank" rel="noopener"><svg><use href="#i-apple"/></svg>App Store</a>
+          <a class="mini-store js-store" data-loja="google_play_passos" href="https://play.google.com/store/apps/details?id=br.com.distribuidoralopes.b2b_app" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg>Google Play</a>
+        </div></li>
+      <li class="fork"><h3>Entre na sua conta</h3>
+        <div class="path"><span class="path-tag">Já compra pelo site</span><p>Use o <strong>mesmo login e senha do site</strong>.</p></div>
+        <div class="path"><span class="path-tag alt">Primeiro acesso</span><p>Toque em <strong>“Entre ou cadastre-se”</strong>, informe o CNPJ e aguarde a aprovação.</p>
+          <!-- [CONFIRMAR] dados pedidos no cadastro e prazo de aprovação --></div></li>
+      <li><h3>Faça seu pedido</h3><p>Monte o pedido e acompanhe pelo app.</p>
+        <div class="step-foot">
+          <span class="mini-check">Seu preço na tela</span>
+          <span class="mini-check">Salve como orçamento</span>
+        </div></li>
+    </ol>
+    <div class="help-bar">
+      <div class="hb-txt">
+        <span class="hb-ic" aria-hidden="true"><svg><use href="#i-wa"/></svg></span>
+        <div><strong>Dúvida no cadastro?</strong><span>Nossa equipe ajuda você pelo WhatsApp.</span></div>
+      </div>
+      <a class="btn-wa js-wa" data-origem="passo_a_passo" href="#"><svg><use href="#i-wa"/></svg>Falar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 6. MARCAS PARCEIRAS ========== -->
+<section class="brands center">
+  <div class="wrap">
+    <h2>Marcas no app</h2>
+    <p class="lead">São <strong>mais de 200 marcas</strong> parceiras para abastecer a sua loja.</p>
+  </div>
+  <div class="marquee">
+    <div class="track" id="track">
+      <div class="logo-card"><img src="assets/marcas/black-decker.webp" alt="Black+Decker" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/dewalt.webp" alt="DeWalt" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/stanley.webp" alt="Stanley" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/irwin.webp" alt="Irwin" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/lorenzetti.webp" alt="Lorenzetti" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/krona.webp" alt="Krona" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/fortlev.webp" alt="Fortlev" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/max.webp" alt="Max Ferramentas" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/astra.webp" alt="Astra" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/adere.webp" alt="Adere" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/dryko.webp" alt="Dryko" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/ilumi.webp" alt="Ilumi" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/unipega.webp" alt="Unipega" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/bakof-tec.webp" alt="Bakof Tec" loading="lazy"></div>
+      <div class="logo-card"><img src="assets/marcas/condor.webp" alt="Condor" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 7. CASES (depoimentos reais pendentes) ========== -->
+<!-- [PENDENTE] Seção oculta até haver depoimentos reais. Para ativar, remova este comentário.
+<section class="cases">
+  <div class="wrap">
+    <h2>Lojistas que já pedem pelo app</h2>
+    <div class="grid-2">
+      <blockquote class="quote">
+        <p>[Depoimento real do cliente 1: uma frase curta sobre como o app mudou a reposição da loja.]</p>
+        <footer><i aria-hidden="true"></i><span><b>[Nome do cliente]</b>[Nome da loja] · [Cidade/UF]</span></footer>
+      </blockquote>
+      <blockquote class="quote">
+        <p>[Depoimento real do cliente 2.]</p>
+        <footer><i aria-hidden="true"></i><span><b>[Nome do cliente]</b>[Nome da loja] · [Cidade/UF]</span></footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+-->
+
+<!-- ========== 8. GARANTIAS ========== -->
+<section class="guar">
+  <div class="wrap">
+    <h2>Sem custo, mesmo atendimento</h2>
+    <div class="grid-3 g2">
+      <!-- [CONFIRMAR] garantia com o comercial --><div class="seal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+        <div><h3>Grátis, sem mensalidade</h3><p>Baixar e usar o app é gratuito.</p></div>
+      </div>
+      <!-- [CONFIRMAR] garantia com o comercial --><div class="seal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M17 11l2 2 4-4"/></svg></div>
+        <div><h3>Seu representante continua com você</h3><p>O app é mais um canal. O atendimento não muda.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 9. QR (computador) ========== -->
+<section class="qr-sec">
+  <div class="wrap qr-grid">
+    <div><span class="eyebrow">Está no computador?</span><h2>Baixe pelo QR code</h2>
+      <p class="lead">Aponte a câmera do celular para o código da sua loja.</p></div>
+    <div class="qr"><img src="assets/qr-ios.png" width="180" height="180" alt="QR code da App Store" loading="lazy"><strong>iPhone</strong><small>App Store</small></div>
+    <div class="qr"><img src="assets/qr-android.png" width="180" height="180" alt="QR code do Google Play" loading="lazy"><strong>Android</strong><small>Google Play</small></div>
+  </div>
+</section>
+
+<!-- ========== 10. FAQ (perguntas qualificadoras) ========== -->
+<section id="duvidas">
+  <div class="wrap faq">
+    <h2>Dúvidas frequentes</h2>
+    <!-- [CONFIRMAR] --><details><summary>Quem pode se cadastrar?</summary><p>Empresas com CNPJ, como lojas de material de construção, ferragens, elétrica, hidráulica, agropecuária e pet shop.</p></details>
+    <!-- [CONFIRMAR] incluir o prazo de aprovação --><details><summary>Quanto tempo leva a aprovação do cadastro?</summary><p>Assim que o cadastro é aprovado, seus preços aparecem no app.</p></details>
+    <!-- [PENDENTE] preencher a resposta e remover o comentário: <details><summary>Já compro com um vendedor. O preço e a condição no app são os mesmos?</summary><p>[Resposta a confirmar com o comercial.]</p></details> -->
+    <!-- [PENDENTE] preencher a resposta e remover o comentário: <details><summary>Tem pedido mínimo? Quais as formas de pagamento?</summary><p>[Pedido mínimo e formas de pagamento a confirmar.]</p></details> -->
+    <!-- [PENDENTE] preencher a resposta e remover o comentário: <details><summary>Para quais regiões o app atende?</summary><p>[Estados atendidos a confirmar, por exemplo MS, MT, RO e AC.]</p></details> -->
+  </div>
+</section>
+
+<!-- ========== 11. CTA FINAL ========== -->
+<section class="final">
+  <div class="wrap">
+    <h2>Baixe o App Lopes</h2>
+        <div class="stores">
+      <a class="store ios js-store" data-loja="app_store" href="https://apps.apple.com/br/app/distribuidora-lopes/id1636501120" target="_blank" rel="noopener">
+        <svg><use href="#i-apple"/></svg><span><small>Baixar na</small>App Store</span></a>
+      <a class="store android js-store" data-loja="google_play" href="https://play.google.com/store/apps/details?id=br.com.distribuidoralopes.b2b_app" target="_blank" rel="noopener">
+        <svg><use href="#i-play"/></svg><span><small>Disponível no</small>Google Play</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© <span id="ano">2026</span> Distribuidora Lopes. Todos os direitos reservados.</span>
+    <span>App Store é marca da Apple Inc. Google Play é marca da Google LLC.</span>
+  </div>
+</footer>
+<a class="wa-float js-wa" data-origem="flutuante" href="#" aria-label="Fale conosco no WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+var CONFIG = {
+  whatsapp: "55XXXXXXXXXXX",            // [PLACEHOLDER] DDI+DDD+número, só dígitos
+  whatsappMsg: "Olá! Preciso de ajuda com o App Lopes.",
+  ga4: "G-XXXXXXXXXX",                  // [PLACEHOLDER]
+  metaPixel: "XXXXXXXXXXXXXXX",         // [PLACEHOLDER]
+  clarity: "XXXXXXXXXX"                 // [PLACEHOLDER]
+};
+(function () {
+  var isSet = function (v) { return v && !/X{4}/.test(v); };
+  var root = document.documentElement, ua = navigator.userAgent || "";
+  if (/iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) root.classList.add("is-ios");
+  else if (/Android/i.test(ua)) root.classList.add("is-android");
+  document.getElementById("ano").textContent = new Date().getFullYear();
+
+  // Hero: troca a imagem do celular pelo vídeo transparente onde o navegador suporta alfa em WebM
+  (function () {
+    var box = document.getElementById("heroMedia"), v = document.getElementById("heroVideo");
+    if (!box || !v) return;
+    var safari = /Safari/.test(ua) && !/Chrome|CriOS|Chromium|Edg|FxiOS|Android/.test(ua);
+    var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var saveData = navigator.connection && navigator.connection.saveData;
+    if (safari || root.classList.contains("is-ios") || calm || saveData || !v.canPlayType('video/webm; codecs="vp9"')) return;
+    function start() {
+      box.classList.add("video-on");
+      v.addEventListener("playing", function () { box.classList.add("has-video"); }, { once: true });
+      v.src = v.getAttribute("data-src"); v.load();
+      var p = v.play(); if (p && p.catch) p.catch(function () {});
+      if ("IntersectionObserver" in window) new IntersectionObserver(function (e) {
+        if (e[0].isIntersecting) { var q = v.play(); if (q && q.catch) q.catch(function () {}); } else v.pause();
+      }).observe(v);
+    }
+    if (document.readyState === "complete") start(); else window.addEventListener("load", start);
+  })();
+
+  // Duplica as marcas para o carrossel girar sem emenda
+  var t = document.getElementById("track");
+  Array.prototype.slice.call(t.children).forEach(function (c) { var d = c.cloneNode(true); d.setAttribute("aria-hidden", "true"); t.appendChild(d); });
+
+  var waUrl = "https://wa.me/" + CONFIG.whatsapp + "?text=" + encodeURIComponent(CONFIG.whatsappMsg);
+  document.querySelectorAll(".js-wa").forEach(function (a) { a.href = waUrl; a.target = "_blank"; a.rel = "noopener"; });
+
+  if (isSet(CONFIG.ga4)) {
+    var g = document.createElement("script"); g.async = true; g.src = "https://www.googletagmanager.com/gtag/js?id=" + CONFIG.ga4; document.head.appendChild(g);
+    window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); }; gtag("js", new Date()); gtag("config", CONFIG.ga4);
+  }
+  if (isSet(CONFIG.metaPixel)) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq("init", CONFIG.metaPixel); fbq("track", "PageView");
+  }
+  if (isSet(CONFIG.clarity)) {
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script",CONFIG.clarity);
+  }
+  function track(evento, params) {
+    if (window.gtag) gtag("event", evento, params);
+    if (window.fbq) fbq("trackCustom", evento, params);
+    if (window.clarity) clarity("event", evento);
+  }
+  document.querySelectorAll(".js-store").forEach(function (a) {
+    a.addEventListener("click", function () { track("clique_loja_app", { loja: a.dataset.loja, secao: a.closest(".final") ? "cta_final" : a.closest(".steps-sec") ? "passo_a_passo" : "topo" }); });
+  });
+  document.querySelectorAll(".js-wa").forEach(function (a) {
+    a.addEventListener("click", function () { track("clique_whatsapp", { origem: a.dataset.origem }); });
+  });
+})();
+</script>
+</body>
+</html>
