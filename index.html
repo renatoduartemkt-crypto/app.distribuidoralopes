@@ -43,7 +43,8 @@ h2{font-size:clamp(1.6rem,3.5vw,2.3rem);margin-bottom:.4em}
 section{padding:72px 0}
 
 /* ===== HERO ===== */
-.hero{background:radial-gradient(120% 80% at 85% 10%,#2b4a78 0%,var(--navy) 55%);color:#fff;padding:28px 0 0;overflow:hidden}
+.hero{background:radial-gradient(120% 80% at 85% 10%,#2b4a78 0%,var(--navy) 55%);color:#fff;padding:28px 0 0;overflow:hidden;position:relative;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:url(assets/bg-armazem.webp) center/cover no-repeat;opacity:.15;mix-blend-mode:luminosity;pointer-events:none}
 .hero .top{display:flex;align-items:center;justify-content:space-between;gap:16px}
 .hero .logo{display:block;height:56px;width:auto;margin-bottom:32px}
 @media (max-width:760px){.hero .logo{height:44px;margin-bottom:22px}}
